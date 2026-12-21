@@ -1,3 +1,18 @@
+public class Main {
+    public static void main(String[] args) {
+        Heroi[] herois = {
+            new Heroi("Merlin", 80, "mago"),
+            new Heroi("Arthur", 30, "guerreiro"),
+            new Heroi("Li", 45, "monge"),
+            new Heroi("Hanzo", 25, "ninja")
+        };
+
+        for (Heroi heroi : herois) {
+            heroi.atacar();
+        }
+    }
+}
+
 class Heroi {
     private String nome;
     private int idade;
@@ -31,20 +46,5 @@ class Heroi {
         }
 
         System.out.println("o " + tipo + " atacou usando " + ataque);
-    }
-}
-
-public class Main {
-    public static void main(String[] args) {
-        Heroi[] herois = {
-            new Heroi("Merlin", 80, "mago"),
-            new Heroi("Arthur", 30, "guerreiro"),
-            new Heroi("Li", 45, "monge"),
-            new Heroi("Hanzo", 25, "ninja")
-        };
-
-        for (Heroi heroi : herois) {
-            heroi.atacar();
-        }
     }
 }
